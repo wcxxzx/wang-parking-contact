@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7fc">
+  <meta name="description" content="挪车联系王先生">
+  <title>挪车联系车主</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #172b4d;
+      background: #f3f7fc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    main {
+      width: min(100%, 440px);
+      padding: 40px 28px;
+      text-align: center;
+      background: #fff;
+      border: 1px solid #e4eaf2;
+      border-radius: 24px;
+      box-shadow: 0 16px 48px rgb(23 43 77 / 8%);
+    }
+
+    .icon {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 20px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #e9f2ff;
+      color: #1769d2;
+      font-size: 38px;
+    }
+
+    h1 { margin: 0; font-size: 28px; }
+    p { margin: 12px 0 28px; color: #667085; }
+
+    a {
+      display: block;
+      padding: 16px;
+      border-radius: 14px;
+      background: #1769d2;
+      color: white;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:focus-visible { outline: 3px solid #172b4d; outline-offset: 3px; }
+    .hint { margin: 20px 0 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true">🚘</div>
+    <h1>挪车请联系</h1>
+    <p>车主：王先生</p>
+    <a href="tel:12345678910" aria-label="拨打王先生电话 12345678910">拨打电话<br>12345678910</a>
+    <p class="hint">感谢理解与配合</p>
+  </main>
+</body>
+</html>
